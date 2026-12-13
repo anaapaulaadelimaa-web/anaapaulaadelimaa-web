@@ -66,6 +66,12 @@ Análise de requisitos, elaboração de casos de teste, checklists, execução d
 Aplicação de técnicas de particionamento de equivalência, análise de valores-limite e elaboração de casos de teste.
 
 [Acessar projeto](https://github.com/anaapaulaadelimaa-web/qa-test-design)
+### 🐍 Fundamentos de Automação com Python
+
+Estruturação inicial de testes automatizados, organização de código, preparação de dados e funções auxiliares utilizando Python.
+
+[Acessar projeto](https://github.com/anaapaulaadelimaa-web/qa-python-automation-fundamentals)
+
 
 ### 📚 Fundamentos de Quality Assurance
 
